@@ -140,4 +140,163 @@ The errors along the way, newest last:
 
 ## Task 6: Reflection
 
-(to be added by the author)
+**Format note.** The assignment allows an AI-generated submission. I am submitting plain
+writing instead, typed by hand, for a simple reason: I find AI-generated art and text
+greasy. It is polished, fluent, and strangely contentless — it leaves no residue of a
+life behind it. A reflection about what should remain human ought to be made the human
+way, even if the human way is slower and less smooth.
+
+### 1. What kind of person would you want to be in that world?
+
+To be honest, I like building the order of my own world. I have always wanted to be an
+architect — not necessarily of buildings, but of data, of systems, of things that hold
+their shape. When I imagine ten years from now, I don't think that desire disappears;
+I think it changes material.
+
+Here is what I mean. An architect's job was never carrying bricks. It is deciding what
+should exist, and how the parts should relate to each other. If AI agents can carry all
+the bricks, then the remaining human work is exactly the part I loved: deciding what
+deserves to be built, and what order is worth defending. So the person I want to be is
+someone who builds deliberately — who treats the ability to make things as a tool rather
+than an identity, and who keeps a small territory of life where the order is his own.
+
+I should also admit something honest: I don't yet know how to combine this instinct
+with AI. But the question asks who I want to be, not what I know how to do — and the
+ambition to construct order has survived every tool in history. I expect it to survive
+this one.
+
+### 2. Which of your current ambitions would still matter?
+
+This year, the Cambridge Dictionary chose "human" as its Word of the Year — its editors
+argued that AI has blurred the line between people and machines enough that the word
+itself now needs defending. That struck me. A dictionary's job is to record usage, not
+to cheerlead; when the record-keepers pick the most ordinary word in the language as
+the word of the year, it tells you something has shifted. Being human used to be a
+default setting. It is now something that needs saying out loud.
+
+My ambition in that world is partly corrective. I still believe in the purity of
+human-made things, and I genuinely don't know whether that belief will still matter in
+the future. But I want to be on the side that keeps it mattering. I am not interested
+in a world where "written by a human" reads like "woven by hand" — a curiosity for
+collectors. And I don't want to watch people delegate their thinking and their making
+to agents until they become, quietly, slaves of the AI: still issuing instructions, no
+longer holding anything. If there is a bias to correct, I want to be one of the people
+correcting it.
+
+### 3. What would you want to be known for beyond your productivity and professional achievements?
+
+Probably something on the moral plane. I would like to be known for having helped
+ordinary people take their lives back from the AI giants and the capital monopolists —
+to have stood on the side of the people who use these systems against the people who
+own them.
+
+I know how that sounds: grand, vague, slightly naïve. But when productivity is no
+longer scarce — when agents can out-produce any of us — the only thing left to be
+known for is which side you were on and what you used your un-scarcity for. I would
+rather be remembered for that than for any metric.
+
+### 4. What are you willing to struggle for, even when an AI agent could make the struggle unnecessary?
+
+The maintenance of physical things.
+
+This is not hypothetical. Court documents show that Anthropic — the company behind
+Claude — spent tens of millions of dollars buying up used books, including rare and
+out-of-print titles, sliced off their spines for high-speed scanning, trained on the
+text, and discarded the paper. A federal court ruled this path legal. To a model, a
+book is a string of tokens; once the string is in the database, the object is waste.
+But the object is not the string. The object carries evidence that a particular hand
+touched it, that a particular reader bent a corner in 1911, that this physical thing
+survived when its author and everyone he knew did not. A database entry has the words
+and nothing else.
+
+Some people would say: it is preserved in the virtual library, that is enough. I would
+struggle for the paper anyway. This is the kind of struggle an AI agent makes
+unnecessary — scanning is faster, cheaper, safer — and that is exactly why it is worth
+having. A struggle that costs nothing proves nothing. The things we fight to keep once
+we no longer *have* to keep them are the things we actually believe in.
+
+### 5. What skills, qualities, or experiences would still make you valuable?
+
+Thinking — actual thinking, the slow and expensive kind. Human aesthetic sense. Moral
+warmth.
+
+I think it is worth being clear about what AI is, underneath. Underneath, it predicts
+a plausible continuation: it has absorbed an enormous amount of what humans have
+written and made, and it produces what statistically resembles more of it. That is a
+genuinely powerful engine, and it produces things that often read well. But
+plausibility is not understanding. A fluent answer carries no stakes — nothing is
+risked by it, no one is responsible for it, no body can be hurt by it. It can imitate
+warmth, because it has swallowed oceans of human warmth; but the warmth is ours,
+served second-hand.
+
+What remains scarce, then, is everything the prediction engine does not have: a point
+of view earned by living, taste that can be wrong, the willingness to take
+responsibility for a judgment, and warmth that costs something to give. Those are the
+things I would invest in. Not because they are commercially safe — I don't know that
+they are — but because they are the things that are actually me.
+
+### 6. If your value is no longer determined primarily by what you can do, how will you define who you are?
+
+This question I have been thinking about for years, and it reminds me of a famous
+scene from *My Own Swordsman* (武林外传), the Chinese sitcom I grew up on. A bandit, Ji
+Wuming, shows up at the inn with his memory wiped, and decides — for no reason he can
+explain — to kill everyone in it. The inn's accountant, Lü Xiucai — *xiucai* being the
+old imperial title for a scholar who had passed the county-level examinations — who
+cannot fight, stalls him with the only weapon he has: questions. Who are you?
+"Ji Wuming" is just a name, a code — you can be called Ji Wuming, so can anyone. Strip
+the code away: who are *you*? Lü works through it mercilessly — am I the one asking, or
+the one being asked? does the question I ask now still belong to the one you heard
+before? — until the bandit, cornered not by a sword but by the logic of his own name,
+answers "I killed myself" and strikes himself down. Lü straightens his robe: knowledge
+is power.
+
+What makes the scene more than a joke is what Ji Wuming's answer reveals. The man has
+amnesia; he cannot remember a single fact about himself. Yet when he is finally forced
+to answer "who are you", he answers correctly — because the one thing amnesia did not
+take is his trade: killing. Strip away a man's memories and what comes out first is
+what he does. That is exactly the future this assignment asks me to get ahead of: if
+what I can do stops defining me, I had better have something else ready.
+
+The scene is comic, but the question is not, and for me it has never been abstract. My
+Chinese name is identical to a well-known Chinese male celebrity's, and I have lived
+with the overlap since I was a child. What actually wore me down is not confusion — I
+have nothing to do with the man, of course — but the ritual. Every self-introduction
+comes with a small hesitation, because I know exactly what is coming: the joke I have
+already heard in a hundred versions, the question everyone asks as if it were the
+first time. Being mistaken for someone else is survivable; being made to introduce
+yourself like a disclaimer is tiring. So I had to start asking, earlier than most, the
+question under the question: apart from a name — even a famous one, especially a
+famous one that is not mine — who am I?
+
+If value no longer comes from what I can do — because agents can do everything — then
+I think identity has to come from what I am willing to be responsible for, and what I
+choose to stand next to. People usually try to distinguish themselves by what they
+uniquely can do. But when what we can do becomes the same, it is the invisible things
+that separate us: what we will answer for, what we will not trade away, whom we will
+sit with. Even if I end up as a fortune-teller whose craft has been entirely replaced
+by an agent, I would still want to carry the responsibility of listening to a human
+heart. That, I think, is my answer to "who are you": not a skill set, but a set of
+promises.
+
+### 7. What should you start doing differently tomorrow?
+
+First, I have to keep learning. I cannot give up on myself at twenty-something on the
+grounds that AI may end up running the world. If it does, the people who understand it
+will matter more, not less; if it doesn't, I will have needed the learning anyway.
+
+Second — and this one feels slightly absurd to say, which is maybe why it is true — I
+should exercise more. The scenario we are imagining makes intelligence abundant; the
+scarcest asset in it may be a healthy body. Keeping one might turn out to be expensive,
+in exactly the way intelligence stops being.
+
+And third, something small: regularly make things without reaching for an agent first.
+A page of writing, a spreadsheet, a drawing. Not out of purity — I already said my
+piece on purity — but because struggle is a muscle, and question 4 above is only
+answerable by people who still have it. And maybe, while I am at it: keep real books on
+a real shelf, and pay attention to where the old paper goes. After watching a court
+bless the shredding of millions of them, I no longer assume they will simply still be
+there.
+
+*Postscript on the scene in question 6: the original dialogue is in Chinese. The
+scholar's final question to the bandit is the one that does the damage: "Who killed me,
+and whom did I kill?" — 是谁杀了我，而我又杀了谁。*
