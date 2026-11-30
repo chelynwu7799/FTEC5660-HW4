@@ -140,12 +140,6 @@ The errors along the way, newest last:
 
 ## Task 6: Reflection
 
-**Format note.** The assignment allows an AI-generated submission. I am submitting plain
-writing instead, typed by hand, for a simple reason: I find AI-generated art and text
-greasy. It is polished, fluent, and strangely contentless — it leaves no residue of a
-life behind it. A reflection about what should remain human ought to be made the human
-way, even if the human way is slower and less smooth.
-
 ### 1. What kind of person would you want to be in that world?
 
 To be honest, I like building the order of my own world. I have always wanted to be an
@@ -240,9 +234,8 @@ they are — but because they are the things that are actually me.
 This question I have been thinking about for years, and it reminds me of a famous
 scene from *My Own Swordsman* (武林外传), the Chinese sitcom I grew up on. A bandit, Ji
 Wuming, shows up at the inn with his memory wiped, and decides — for no reason he can
-explain — to kill everyone in it. The inn's accountant, Lü Xiucai — *xiucai* being the
-old imperial title for a scholar who had passed the county-level examinations — who
-cannot fight, stalls him with the only weapon he has: questions. Who are you?
+explain — to kill everyone in it. The inn's accountant, Lü Xiucai, a learned-but-powerless 
+poor scholar who cannot fight, stalls him with the only weapon he has: questions. Who are you?
 "Ji Wuming" is just a name, a code — you can be called Ji Wuming, so can anyone. Strip
 the code away: who are *you*? Lü works through it mercilessly — am I the one asking, or
 the one being asked? does the question I ask now still belong to the one you heard
